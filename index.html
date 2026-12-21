@@ -8,8 +8,8 @@
     <base href="/streck-web/">
     
 <script type="module">
-import init, * as bindings from '/streck-web/streck-web-34dc2206d62cc351.js';
-const wasm = await init({ module_or_path: '/streck-web/streck-web-6dcfdaa15cd0df2a_bg.wasm' });
+import init, * as bindings from '/streck-web/streck-web-3cf6cc850801a058.js';
+const wasm = await init({ module_or_path: '/streck-web/streck-web-3ab292c82f208fb5_bg.wasm' });
 
 
 window.wasmBindings = bindings;
@@ -29,7 +29,7 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
       #startup { position: fixed; inset: 0; display: grid; place-content: center; padding: 2rem; font: 1rem sans-serif; }
       #startup[hidden] { display: none; }
     </style>
-  <link rel="modulepreload" href="/streck-web/streck-web-34dc2206d62cc351.js" crossorigin="anonymous" integrity="sha384-d8TCzO5fJ0yOLMv29GTT0+41wMFxN0uIkJAW2jSDvkmEWhOXuZKAA84Sb9nffNP5"><link rel="preload" href="/streck-web/streck-web-6dcfdaa15cd0df2a_bg.wasm" crossorigin="anonymous" integrity="sha384-j8Pe/+fE4zIBx25MY87wadtxOnVR18z4LX8SOgpUxbgydJ5bwkYBDxOEKXKstPUp" as="fetch" type="application/wasm"></head>
+  <link rel="modulepreload" href="/streck-web/streck-web-3cf6cc850801a058.js" crossorigin="anonymous" integrity="sha384-yRRqQq1kQA6e03i7lWMgE6hfBNk5k2beYDVP8wyTE3AXEM59DkecLbRgETy2Yh1m"><link rel="preload" href="/streck-web/streck-web-3ab292c82f208fb5_bg.wasm" crossorigin="anonymous" integrity="sha384-ICtfZNsQtxu5uspgBsyd7+vNs9ZgpPpB77NR2Ar8vkxYTvZVwozWzj52rKMvNCTG" as="fetch" type="application/wasm"></head>
   <body>
     <canvas id="streck" aria-label="Streck floor-plan editor"></canvas>
     <div id="startup" role="status">
